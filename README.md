@@ -4,10 +4,10 @@ Use a Buy button, an inline Checkout or a Deadline timer in a forum post. Seller
 
 ## Install
 
-For NodeBB 4.17.1 and later 4.x releases with the default Markdown parser. Download `nodebb-plugin-plandalf-1.0.0.tgz` from the [latest release](https://github.com/plandalf/nodebb-plugin-plandalf/releases/latest). Put the file in your forum directory and run these commands there.
+For NodeBB 4.17.1 and later 4.x releases with the default Markdown parser. Run these commands in your forum directory.
 
 ```sh
-npm install ./nodebb-plugin-plandalf-1.0.0.tgz
+npm install nodebb-plugin-plandalf
 ./nodebb activate nodebb-plugin-plandalf
 ./nodebb build
 ./nodebb restart
