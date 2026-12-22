@@ -1,0 +1,12 @@
+{
+  "name": "nodebb-plugin-plandalf",
+  "version": "1.0.0",
+  "description": "Add Plandalf Buy buttons, inline Checkouts and Deadline timers to NodeBB.",
+  "license": "MIT",
+  "author": "Plandalf",
+  "keywords": ["nodebb", "nodebb-plugin", "checkout", "plandalf"],
+  "nbbpm": { "compatibility": "^4.17.1" },
+  "main": "library.js",
+  "files": ["library.js", "tags.js", "client.js", "admin.js", "plugin.json", "templates", "images", "CHANGELOG.md"],
+  "scripts": { "test": "node --test test/*.js" }
+}

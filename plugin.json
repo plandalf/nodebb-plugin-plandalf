@@ -1,0 +1,21 @@
+{
+  "id": "nodebb-plugin-plandalf",
+  "name": "Plandalf",
+  "settingsRoute": "/admin/plugins/plandalf",
+  "templates": "./templates",
+  "scripts": ["client.js"],
+  "modules": { "../admin/plugins/plandalf.js": "./admin.js" },
+  "staticDirs": { "images": "images" },
+  "hooks": [
+    { "hook": "static:app.load", "method": "init" },
+    { "hook": "filter:admin.header.build", "method": "menu" },
+    { "hook": "filter:settings.set", "method": "validate" },
+    { "hook": "filter:config.get", "method": "config" },
+    { "hook": "static:privileges.global.init", "method": "register" },
+    { "hook": "filter:post.create", "method": "create" },
+    { "hook": "filter:post.edit", "method": "edit" },
+    { "hook": "filter:parse.post", "method": "parse", "priority": 100 },
+    { "hook": "filter:widgets.getWidgets", "method": "widgets" },
+    { "hook": "filter:widget.render:plandalf", "method": "widget" }
+  ]
+}
